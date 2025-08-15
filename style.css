@@ -1,0 +1,90 @@
+body {
+    font-family: "Trirong", serif;
+    /* text-shadow: 3px 3px 3px #6e6d6d; */
+    margin: 0;
+    padding: 80px;
+    background-image: url("https://www.google.com/imgres?q=background%20image&imgurl=https%3A%2F%2Fstatic.vecteezy.com%2Fsystem%2Fresources%2Fthumbnails%2F010%2F008%2F086%2Fsmall_2x%2Fbackground-dimension-3d-graphic-message-board-for-text-and-message-design-line-shadow-for-modern-web-design-free-vector.jpg&imgrefurl=https%3A%2F%2Fwww.vecteezy.com%2Ffree-vector%2Fbackground-design&docid=GxvNl7wU6aGCOM&tbnid=CMwT-PLrtMdcGM&vet=12ahUKEwi_oYLzkZOJAxWRnK8BHfX-BM8QM3oECHcQAA..i&w=640&h=400&hcb=2&ved=2ahUKEwi_oYLzkZOJAxWRnK8BHfX-BM8QM3oECHcQAA");
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.container {
+    width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.532);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.538);
+    border-radius: 15px;
+}
+
+
+h2 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+label {
+    margin-bottom: 5px;
+}
+
+input {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background-color: #1ecf27;
+    color: white;
+    transition-duration: 0.4s;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3c005d;
+}
+
+#ganttChart {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.gantt-block {
+    padding: 5px;
+    background-color: #d19554;
+    color: white;
+    margin-right: 5px;
+    text-align: center;
+    border-radius: 3px;
+}
+
+#ganttChart span {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+#result {
+    margin-top: 20px;
+}
+
+h3 {
+    margin-bottom: 5px;
+}
+
+p {
+    padding: 10px;
+    background-color: #976edd;
+    border-radius: 5px;
+    white-space: pre-line;
+}
